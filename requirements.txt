@@ -5,3 +5,7 @@ python-dotenv
 kalshi-python
 py-clob-client
 pandas
+cryptography
+openai
+feedparser
+beautifulsoup4

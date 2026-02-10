@@ -1,4 +1,4 @@
-#!/Users/cadenewell/go/src/github.com/cnewell0/prediction_market_edge_app/.venv/bin/python3.11
+#!/Users/cadenewell/go/src/github.com/cnewell0/prediction_market_edge_app/.venv/bin/python3
 import sys
 from httpx import main
 if __name__ == '__main__':
