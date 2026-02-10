@@ -1,0 +1,7 @@
+pydantic
+pydantic-settings
+pytest
+python-dotenv
+kalshi-python
+py-clob-client
+pandas
